@@ -5,10 +5,9 @@ I am an Electrical Engineering undergraduate with a sincere interest in global e
 
 ## Objective
 
-My journey started with an Audio Video technician into Engineer, I am now taking interest and dedicate my passion into an Electrical Engineering mainly focusing in Power Engineering. I would like to help distribute a sustainstable electricity to the world.
+My journey started as an Audio Video technician, then transitioned into becoming an Engineer. I am now dedicating my passion to Electrical Engineering, mainly focusing on Power Engineering. I aim to help distribute sustainable electricity to the world.
 
 ## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
@@ -17,13 +16,6 @@ My journey started with an Audio Video technician into Engineer, I am now taking
 | C,C++, Creo CAD, Microsoft Office             | Personal Project |
 | Electronic service and repair                 | BLK Industrial Work Practices|
 
-## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
-<div>
-<a href="https://madiun.disnakertrans.jatimprov.go.id/kejuruan/13">
-    <img src="https://madiun.disnakertrans.jatimprov.go.id/assets/images/logo.png" width="80" alt="Disnakertrans Madiun Logo" />
-  </a>
-</div>
 
 ## Projects
 - Robotic Trike Design
