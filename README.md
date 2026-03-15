@@ -50,7 +50,7 @@ I'm an EE student building toward a career in **global power engineering and ene
 |--------|-------------|------|
 | [🤖 Autonomous Robotic Trike](https://github.com/kjoglondor/robotic-trike) | Self-navigating vehicle with IR obstacle avoidance — no human input during run | PBASIC · Basic Stamp II · IR Sensors · Creo |
 | [⌨️ String Processing CLI](https://github.com/kjoglondor/string-processing-cli) | 9-command C program: toggle, compress, tokenize, reverse, history — pointers & string.h | C · Pointers · Makefile · UNIX |
-| [🔢 Lo Shu Magic Square](https://github.com/kjoglondor/lo-shu-magic-square) | C++ validator for 3×3 magic square arrays using modular Boolean logic | C++ · Boolean Logic · Arrays |
+| [🔢 Lo Shu Magic Square](https://github.com/kjoglondor/-Lo-Shu-Magic-Square-Validator.git) | C++ validator for 3×3 magic square arrays using modular Boolean logic | C++ · Boolean Logic · Arrays |
 | [🔌 KiCad PCB Self-Study](https://github.com/kjoglondor/kicad-pcb-study) *(in progress)* | 2-layer boards: LED driver & LDO regulator — power delivery design fundamentals | KiCad 8 · PCB Layout |
 
 ---
